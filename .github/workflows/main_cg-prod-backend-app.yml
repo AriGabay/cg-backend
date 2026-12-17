@@ -65,7 +65,7 @@ jobs:
       - name: Set up Node.js version
         uses: actions/setup-node@v3 # ✅ עדכון לגרסה החדשה
         with:
-          node-version: '20.x' # ✅ עדכון ל-Node.js 20
+          node-version: '22.x' # תואם לגרסת ה-runtime ב-Azure (Node 22 LTS)
 
       - name: npm install, build, and test
         run: |

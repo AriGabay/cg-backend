@@ -12,6 +12,9 @@
     "lint": "eslint .  --ext .js",
     "format:check": "prettier --check ."
   },
+  "engines": {
+    "node": ">=20"
+  },
   "author": "Me",
   "license": "ISC",
   "dependencies": {
